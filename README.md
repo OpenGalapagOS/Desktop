@@ -15,8 +15,8 @@ An app of GalapagOS is to open from the computer's own start menu and to show as
 so using apps will take no desktop. This repository is for those who want the whole screen of the guest: the
 desktop, the list of apps, the bars and the file manager.
 
-[GalapagOS](https://github.com/OpenGalapagOS/GalapagOS) is where the parts are put together and the
-version of each is pinned.
+The parts are put together, and the version of each is pinned, in a repository of GalapagOS that is not
+public yet.
 
 ## Status
 
