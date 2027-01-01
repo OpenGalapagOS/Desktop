@@ -36,7 +36,7 @@ Nothing is written yet. It is written last, when apps for macOS and iOS run.
 
 | Part | Source |
 |---|---|
-| All of it | written here, in a design of our own. The names, icons and arrangement of Apple's desktops are not copied |
+| All of it | written here. Its sizes, colours and motion are to follow macOS. The logo, fonts, names, icons, wallpaper and arrangement are our own, and those of Apple's desktops are not copied |
 
 ## Where it ends
 
